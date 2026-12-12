@@ -1,0 +1,30 @@
+# Ciencia de datos
+
+> Del dato crudo a la decisión: hacer buenas preguntas, limpiar, explorar, visualizar, minar datos y texto y comunicar resultados con pandas y Polars, con código que corre en la página.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/ciencia-de-datos/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/ciencia-de-datos/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/ciencia-de-datos/temario.md)
+
+## Parte 1 · La pregunta y los datos
+
+- [01. Buenas preguntas](https://aaramirez.github.io/ciencia-de-datos/01-buenas-preguntas.md)
+- [02. pandas y Polars](https://aaramirez.github.io/ciencia-de-datos/02-datos-tabulares.md)
+- [03. Limpieza](https://aaramirez.github.io/ciencia-de-datos/03-limpieza.md)
+- [04. Agrupar, unir y remodelar](https://aaramirez.github.io/ciencia-de-datos/04-agrupar-unir-remodelar.md)
+
+## Parte 2 · Explorar y mostrar
+
+- [05. Análisis exploratorio](https://aaramirez.github.io/ciencia-de-datos/05-analisis-exploratorio.md)
+- [06. Visualización](https://aaramirez.github.io/ciencia-de-datos/06-visualizacion.md)
+
+## Parte 3 · Encontrar patrones y contarlos
+
+- [07. Minería de datos](https://aaramirez.github.io/ciencia-de-datos/07-mineria-de-datos.md)
+- [08. Minería de texto](https://aaramirez.github.io/ciencia-de-datos/08-mineria-de-texto.md)
+- [09. Comunicar](https://aaramirez.github.io/ciencia-de-datos/09-comunicar.md)
+- [10. Proyecto integrador](https://aaramirez.github.io/ciencia-de-datos/10-proyecto-integrador.md)
